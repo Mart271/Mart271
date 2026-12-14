@@ -2,9 +2,9 @@
 
 <div align="center">
 
-<img src="assets/hero-banner.svg" width="100%" alt="MARK — Computer Science Student, Backend Developer, Cybersecurity Enthusiast, Machine Learning Explorer" />
+<img src="assets/hero-banner.svg" width="100%" alt="MARK — Computer Science Student, Backend Developer, Machine Learning Explorer" />
 
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00AEEF&center=true&vCenter=true&width=700&lines=Backend+Developer+in+training;Cybersecurity+Enthusiast;Machine+Learning+Explorer;Building+enterprise-grade+systems" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00AEEF&center=true&vCenter=true&width=700&lines=Backend+Developer+in+training;Machine+Learning+Explorer;Building+enterprise-grade+systems" alt="Typing animation" />
 
 <br/>
 
@@ -13,7 +13,7 @@
 <br/><br/>
 
 > **CURRENT MISSION**
-> Building scalable software, enterprise systems, and cybersecurity solutions
+> Building scalable software and enterprise systems
 > while continuously improving as a developer.
 
 <br/>
@@ -41,7 +41,6 @@
 | Module | State |
 |:--|:--|
 | Backend Development | `● ACTIVE` |
-| Cybersecurity | `● ACTIVE` |
 | Machine Learning | `● ACTIVE` |
 | Enterprise Applications | `● ACTIVE` |
 
@@ -71,9 +70,9 @@ Kotlin      █████░░░░░   loading…
 
 ## `◢` PROFILE
 
-I'm Mark, a Computer Science student who builds software that has to survive contact with real users — workforce platforms, intrusion detection pipelines, and marketplace systems, not just coursework.
+I'm Mark, a Computer Science student who builds software that has to survive contact with real users — workforce platforms and event marketplaces.
 
-My main interest is **backend architecture**: designing APIs, data models, and services that stay maintainable as they grow. That naturally pulled me into **enterprise software** patterns, into **cybersecurity** (where I work with Suricata and ML-based network anomaly detection), and into **AI-powered systems** that turn raw data into decisions.
+My main interest is **backend architecture**: designing APIs, data models, and services that stay maintainable as they grow. That naturally pulled me into **enterprise software** patterns and **AI-powered systems** that turn raw data into decisions.
 
 I treat every project as a chance to close the gap between "it works" and "it's engineered" — and I'm comfortable being a beginner at something new every month.
 
@@ -110,30 +109,7 @@ I treat every project as a chance to close the gap between "it works" and "it's 
 <tr>
 <td>
 
-### `02` 🛡️ Intrusion Detection System — ML-Powered Network Defense
-
-**Overview** — A hybrid intrusion detection system that pairs **Suricata's** signature-based engine with machine learning models to catch what static rules miss. Network traffic is captured, featurized, and scored in near real time.
-
-**How it works**
-
-- Suricata inspects live traffic and emits structured alert/flow data
-- A **Random Forest** classifier labels traffic against known attack patterns
-- An **Isolation Forest** model flags statistical anomalies — unknown or zero-day-style behavior
-- A **Flask** dashboard surfaces alerts, model verdicts, and traffic analytics for the analyst
-
-**Tech stack** &nbsp;
-<img src="https://img.shields.io/badge/Python-09121F?style=flat-square&logo=python&logoColor=6FD6FF" alt="Python"/> <img src="https://img.shields.io/badge/Suricata-09121F?style=flat-square&logo=suricata&logoColor=6FD6FF" alt="Suricata"/> <img src="https://img.shields.io/badge/Flask-09121F?style=flat-square&logo=flask&logoColor=6FD6FF" alt="Flask"/> <img src="https://img.shields.io/badge/scikit--learn-09121F?style=flat-square&logo=scikitlearn&logoColor=6FD6FF" alt="scikit-learn"/> <img src="https://img.shields.io/badge/pandas-09121F?style=flat-square&logo=pandas&logoColor=6FD6FF" alt="pandas"/>
-
-**Status** — `🟢 FUNCTIONAL PROTOTYPE`
-
-**Highlights** — Combines rule-based and behavioral detection, reducing blind spots that either approach has on its own.
-
-</td>
-</tr>
-<tr>
-<td>
-
-### `03` 🎟️ Venora — Modern Event Marketplace Platform
+### `02` 🎟️ Venora — Modern Event Marketplace Platform
 
 **Overview** — A marketplace where organizers publish events and attendees discover, book, and manage tickets — built as a full product: listings, search, booking flow, and organizer tooling.
 
@@ -182,10 +158,6 @@ I treat every project as a chance to close the gap between "it works" and "it's 
 **Machine Learning**
 
 <img src="https://img.shields.io/badge/pandas-09121F?style=flat-square&logo=pandas&logoColor=6FD6FF" alt="pandas"/> <img src="https://img.shields.io/badge/scikit--learn-09121F?style=flat-square&logo=scikitlearn&logoColor=6FD6FF" alt="scikit-learn"/> <img src="https://img.shields.io/badge/Random_Forest-09121F?style=flat-square&logoColor=6FD6FF" alt="Random Forest"/> <img src="https://img.shields.io/badge/Isolation_Forest-09121F?style=flat-square&logoColor=6FD6FF" alt="Isolation Forest"/>
-
-**Cybersecurity**
-
-<img src="https://img.shields.io/badge/Suricata-09121F?style=flat-square&logo=suricata&logoColor=6FD6FF" alt="Suricata"/> <img src="https://img.shields.io/badge/Network_Security-09121F?style=flat-square&logo=wireshark&logoColor=6FD6FF" alt="Network Security"/> <img src="https://img.shields.io/badge/IDS-09121F?style=flat-square&logoColor=6FD6FF" alt="IDS"/>
 
 **Database**
 
@@ -242,8 +214,6 @@ Redis       █████░░░░░
 Kubernetes      ░░░░░░░░░░
 AWS / Azure     ░░░░░░░░░░
 Terraform       ░░░░░░░░░░
-Adv. CyberSec   ░░░░░░░░░░
-Cloud Security  ░░░░░░░░░░
 AI Engineering  ░░░░░░░░░░
 ```
 
@@ -292,7 +262,7 @@ AI Engineering  ░░░░░░░░░░
 
 | Category | Entry | Status |
 |:--|:--|:--|
-| 🎓 Certifications | *In progress — security and cloud certifications queued* | `LOADING` |
+| 🎓 Certifications | *In progress — cloud certifications queued* | `LOADING` |
 | 🏆 Awards | *To be unlocked* | `LOCKED` |
 | 👥 Leadership | *To be unlocked* | `LOCKED` |
 | 🌐 Open Source | First contributions planned — issues and PRs incoming | `QUEUED` |
