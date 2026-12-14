@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/hero-banner.svg" width="100%" alt="MARK — Computer Science Student, Backend Developer, Machine Learning Explorer" />
+<img src="assets/profile-banner.svg" width="100%" alt="MARK — Computer Science Student, Backend Developer, Machine Learning Explorer" />
 
 <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=00AEEF&center=true&vCenter=true&width=700&lines=Backend+Developer+in+training;Machine+Learning+Explorer;Building+enterprise-grade+systems" alt="Typing animation" />
 
